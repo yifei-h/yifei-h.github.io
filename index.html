@@ -1092,6 +1092,10 @@
       <ul class="news-list">
         <li class="news-item">
           <span class="news-date">2026.12</span>
+          <span>Open-sourced <strong>RobotDLSS-RT</strong> (code on <a href="https://github.com/hyf3513OneGO/RobotDLSS-RT" target="_blank" rel="noopener noreferrer">GitHub</a> &amp; weights on <a href="https://huggingface.co/HUANGYIFEI/RobotDLSS-RT" target="_blank" rel="noopener noreferrer">Hugging Face</a>) &mdash; real-time neural rendering for visual sim-to-real robotics.</span>
+        </li>
+        <li class="news-item">
+          <span class="news-date">2026.12</span>
           <span><strong>Zero-Tracker</strong> is now on <a href="https://arxiv.org/abs/2612.05294" target="_blank" rel="noopener noreferrer">arXiv</a> — zero-shot cross-embodiment humanoid tracking evaluated across 33 humanoids and deployed on a physical Unitree G1 at 50 Hz.</span>
         </li>
         <li class="news-item">
@@ -1228,14 +1232,14 @@
 
       <div class="sys-grid">
 
-        <!-- System 1: RoboDLSS -->
+        <!-- System 1: RobotDLSS-RT -->
         <article class="sys-card">
           <div class="sys-media">
             <div class="compare-wrap" id="robodlssCompare">
-              <img class="compare-img" src="assets/robodlss_out.jpg" alt="RoboDLSS real-time photorealistic output" loading="lazy" />
+              <img class="compare-img" src="assets/robodlss_out.jpg" alt="RobotDLSS-RT real-time photorealistic output" loading="lazy" />
               <img class="compare-img compare-before" src="assets/robodlss_raw.jpg" alt="Raw MuJoCo simulation input" loading="lazy" />
               <span class="compare-label compare-label-left">MuJoCo Raw</span>
-              <span class="compare-label compare-label-right">RoboDLSS (~60 FPS)</span>
+              <span class="compare-label compare-label-right">RobotDLSS-RT (~60 FPS)</span>
               <div class="compare-divider" aria-hidden="true">
                 <div class="compare-handle">
                   <svg viewBox="0 0 24 24">
@@ -1243,12 +1247,12 @@
                   </svg>
                 </div>
               </div>
-              <input class="compare-range" type="range" min="0" max="100" value="50" aria-label="Compare raw MuJoCo rendering and RoboDLSS output" />
+              <input class="compare-range" type="range" min="0" max="100" value="50" aria-label="Compare raw MuJoCo rendering and RobotDLSS-RT output" />
             </div>
           </div>
           <div class="sys-body">
             <div class="sys-top">
-              <h3 class="sys-title">RoboDLSS</h3>
+              <h3 class="sys-title">RobotDLSS-RT</h3>
               <span class="sys-tag">Sim-to-Real Rendering</span>
             </div>
             <p class="sys-desc">
@@ -1260,7 +1264,10 @@
               <span class="chip">MuJoCo</span>
             </div>
             <div class="sys-footer">
-              <span class="status-muted">In progress &middot; details coming soon</span>
+              <div class="action-row">
+                <a class="btn-sm btn-sm-primary" href="https://github.com/hyf3513OneGO/RobotDLSS-RT" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a class="btn-sm" href="https://huggingface.co/HUANGYIFEI/RobotDLSS-RT" target="_blank" rel="noopener noreferrer">Hugging Face</a>
+              </div>
             </div>
           </div>
         </article>
